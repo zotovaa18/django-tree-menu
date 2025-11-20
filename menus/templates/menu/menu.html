@@ -1,0 +1,9 @@
+{% load menu_tags %}
+
+<ul class="menu-root">
+    {% for item in tree|dict_get:None %}
+        {% include "menu/menu_item.html" with item=item tree=tree active_item_id=active_item_id expanded=expanded %}
+    {% endfor %}
+</ul>
+
+
